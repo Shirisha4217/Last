@@ -1,0 +1,28 @@
+/* Style for headings */
+h3, h4 {
+    font-family: Arial, sans-serif;
+}
+
+/* Spacing for label checkboxes */
+label {
+    display: block;
+    margin-left: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Optional: better checkbox size */
+input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+}
+
+/* Responsive layout (basic example) */
+@media (max-width: 600px) {
+    label {
+        margin-left: 10px;
+        font-size: 14px;
+    }
+    h3, h4 {
+        font-size: 18px;
+    }
+}
